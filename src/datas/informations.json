@@ -1,0 +1,48 @@
+{
+    "signup":{
+        "name":"Praveen Raj",
+        "email":"raj27praveen2@gmail.com",
+        "usedEmail":"raj27praveen@gmail.com"
+
+        
+
+    },
+
+    "login":{
+        "validEmail":"raj27praveen@gmail.com",
+        "validPassword":"1234567890",
+        "invalidEmail":"hihello@gmail.com",
+        "invalidPassword":"0112223333"
+
+    },
+
+    "signupInfo":{
+        "password":"1234567890",
+        "firstName":"Praveen ",
+        "lastName":"Raj",
+        "address":"Kelamnbakkam Chennai",
+        "country":"India",
+        "state":"Tamil Nadu",
+        "city":"Chennai",
+        "zipcode":"611123",
+        "mobileNumber":"0987654321",
+        "birthDay":"10",
+        "birthMonth":"January",
+        "birthYear":"2000"
+    },
+
+    "common":{
+        "name":"Praveen Raj",
+        "email":"raj27praveen@gmail.com"
+    },
+
+    "cardInfo":{
+        "nameOnCard":"Praveen Raj",
+        "cardNumber":"0987654321",
+        "cvNumber":"789",
+        "expiryMonth":"11",
+        "expriyYear":"2222"
+    }
+
+    
+}

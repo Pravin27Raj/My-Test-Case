@@ -1,0 +1,193 @@
+{
+    "headers":{
+        "home":"//a[normalize-space()='Home']",
+        "products":"//a[@href='/products']",
+        "cart":"//header[@id='header']//li[3]",
+        "logout":"//a[normalize-space()='Logout']",
+        "signup&Login":"//a[normalize-space()='Signup / Login']",
+        "loggedInAsYourName":"//b[normalize-space()='Praveen Raj']",
+        "contactUs":"//a[normalize-space()='Contact us']",
+        "deleteAccountButton":"//a[normalize-space()='Delete Account']",
+        "testCases":"//header[@id='header']//li[5]",
+        "apiTesting":"//a[normalize-space()='API Testing']",
+        "videoTutorials":"//a[normalize-space()='Video Tutorials']"
+
+    },
+
+    "productsPage":{
+        "allProducts":"//h2[normalize-space()='All Products']",
+        "searchbox":"//input[@id='search_product']",
+        "searchButton":"//i[@class='fa fa-search']",
+        "searchedProducts":"//h2[normalize-space()='Searched Products']",
+        "searchedResultsFullPage":"//div[@class='features_items']",
+        "addToCart":"//button[normalize-space()='Add to cart']",
+        "writeYourReview":"//a[normalize-space()='Write Your Review']",
+        "viewCartPopUp":"//u[normalize-space()='View Cart']",
+        "blueTop":{
+            "rs":"(//h2[contains(text(),'Rs. 500')])[1]",
+            "viewProduct":"(//a[contains(text(),'View Product')])[1]",
+            "category":"//p[normalize-space()='Category: Women > Tops']",
+            "availability":"//div[@class='product-details']//p[1]",
+            "condition":"//div[@class='product-details']//p[1]",
+            "brand":"//div[@class='product-details']//p[1]",
+            "price":"//span[normalize-space()='Rs. 500']",
+            "addToCart":"(//a[@class='btn btn-default add-to-cart'][normalize-space()='Add to cart'])[1]"
+        },
+        "menTshirt":{
+            "addToCart":"(//a[@class='btn btn-default add-to-cart'][normalize-space()='Add to cart'])[3]"
+        },
+        "sleevelessDress":{
+            "addToCart":"//p[text()='Sleeveless Dress']/following-sibling::a[contains(text(),'Add to cart')]"
+        },
+        "productReview":{
+            "name":"//input[@id='name']",
+            "emal":"//input[@id='email']",
+            "addReviewBox":"//textarea[@id='review']",
+            "submitButton":"//button[@id='button-review']",
+            "thankYouMessage":"//span[normalize-space()='Thank you for your review.']"
+        }
+
+    },
+
+    "cartPage":{
+        "proceedToCheckout":"//a[normalize-space()='Proceed To Checkout']",
+        "register&loginPopup":"//u[normalize-space()='Register / Login']",
+        "commentBoxOnOrder":"//textarea[@name='message']",
+        "placeOrderButton":"//a[normalize-space()='Place Order']",
+        "orderPlaced!":"//b[normalize-space()='Order Placed!']",
+        "downloadInvoiceButton":"//a[normalize-space(text())='Download Invoice']",
+        "removeProduct":{
+            "first":"(//a[@class='cart_quantity_delete'])[1]",
+            "second":"(//a[@class='cart_quantity_delete'])[2]",
+            "third":"(//a[@class='cart_quantity_delete'])[3]",
+            "fourth":"(//a[@class='cart_quantity_delete'])[4]",
+            "fifth":"(//a[@class='cart_quantity_delete'])[1]"
+        }
+
+    },
+
+    "signup&loginPage":{
+        "loginToYourAccount":"//h2[normalize-space()='Login to your account']",
+        "loginEmail":"//input[@data-qa='login-email']",
+        "loginPasskey":"//input[@placeholder='Password']",
+        "loginButton":"//button[normalize-space()='Login']",
+        "newUserSignup!":"//h2[normalize-space()='New User Signup!']",
+        "signupName":"//input[@placeholder='Name']",
+        "signupEmail":"//input[@data-qa='signup-email']",
+        "signupButton":"//button[normalize-space()='Signup']",
+        "yourEmailOrPasswordIsIncorrect":"//p[normalize-space()='Your email or password is incorrect!']",
+        "emailAlreadyExist":"//p[normalize-space()='Email Address already exist!']",
+        "continueButton":"//a[normalize-space()='Continue']"
+    },
+
+    "signupInfos":{
+        "enterAccountInformation":"//b[normalize-space()='Enter Account Information']",
+        "mr.":"//input[@id='id_gender1']",
+        "mrs.":"//input[@id='id_gender2']",
+        "password":"//input[@id='password']",
+        "birthDay":"//select[@id='days']",
+        "birthMonth":"//select[@id='months']",
+        "birthYear":"//select[@id='years']",
+        "firstName":"//input[@id='first_name']",
+        "lastName":"//input[@id='last_name']",
+        "company":"//input[@id='company']",
+        "address":"//input[@id='address1']",
+        "country":"//select[@id='country']",
+        "state":"//input[@id='state']",
+        "city":"//input[@id='city']",
+        "zipcode":"//input[@id='zipcode']",
+        "mobileNumber":"//input[@id='mobile_number']",
+        "createAccountButton":"//button[normalize-space()='Create Account']",
+        "accountCreated!":"//b[normalize-space()='Account Created!']",
+        "continueButton":"//a[normalize-space()='Continue']",
+        "loggedInAsYourName":"//b[normalize-space()='Praveen Raj']",
+        "deleteAccountButton":"//a[normalize-space()='Delete Account']",
+        "accountDeleted!":"//b[normalize-space()='Account Deleted!']"
+    },
+
+    "commonkeys":{
+        "continueButton":"//a[normalize-space()='Continue']",
+        "deleteAccountButton":"//a[normalize-space()='Delete Account']",
+        "accountDeleted!":"//b[normalize-space()='Account Deleted!']",
+        "upArrow":"//a[@id='scrollUp']"
+    },
+
+    "contactUsPage":{
+        "contactUs":"//div[@class='col-sm-12']//h2[@class='title text-center']",
+        "getInTouch":"//h2[normalize-space()='Get In Touch']",
+        "name":"//input[@placeholder='Name']",
+        "email":"//input[@placeholder='Email']",
+        "subject":"//input[@placeholder='Subject']",
+        "messageBox":"//textarea[@id='message']",
+        "chooseFile":"//input[@name='upload_file']",
+        "submitButton":"//input[@name='submit']",
+        "successMessage":"//div[@class='status alert alert-success']",
+        "homeButton":"//span[normalize-space()='Home']"
+    },
+
+    
+    "testCasesPage":{
+        "testCasesText":"//b[normalize-space()='Test Cases']"
+
+
+    },
+
+    "footer":{
+        "subscription":"//h2[normalize-space()='Subscription']",
+        "subscriptionEmail":"//input[@id='susbscribe_email']",
+        "subscriptionButton":"//i[@class='fa fa-arrow-circle-o-right']",
+        "subscriptionSuccessfull":"//div[contains(text(),'You have been successfully subscribed!')]"
+    },
+
+    "cardDetails":{
+        "nameOnCard":"//input[@name='name_on_card']",
+        "cardNumber":"//input[@name='card_number']",
+        "cvNumber":"//input[@placeholder='ex. 311']",
+        "expiryMonth":"//input[@placeholder='MM']",
+        "expriyYear":"//input[@placeholder='YYYY']",
+        "confirmOrderButton":"//button[@id='submit']"
+
+    },
+
+    "homePage":{
+        "tittleTextCentre":"//h2[@class='title text-center']",
+        "FullFledgedsubTopic":"//div[@class='item active']//h2[contains(text(),'Full-Fledged practice website for Automation Engin')]",
+        "category":"//h2[normalize-space()='Category']",
+        "womenTopsProducts":"//h2[normalize-space()='Women - Tops Products']",
+        "womenDressProducts":"//h2[normalize-space()='Women - Dress Products']",
+        "womenSareeProducts":"//h2[normalize-space()='Women - Saree Products']",
+        "menTshirtsProducts":"//h2[normalize-space()='Men - Tshirts Products']",
+        "menJeansProducts":"//h2[normalize-space()='Men - Jeans Products']",
+        "kidsDressProducts":"//h2[normalize-space()='Kids - Dress Products']",
+        "kidsDress&topsProducts":"//h2[normalize-space()='Kids - Tops & Shirts Products']",
+        "brands":"//h2[normalize-space()='Brands']",
+            "brandsSubTopic":{
+                "polo":"//a[@href='/brand_products/Polo']",
+                "babyhug":"//a[@href='/brand_products/Babyhug']"
+            },
+        "categories":{
+            "women":"//a[normalize-space()='Women']",
+            "men":"//a[normalize-space()='Men']",
+            "kids":"//a[normalize-space()='Kids']",
+            "womenSubCategory":{
+                "dress":"//div[@id='Women']//a[contains(text(),'Dress')]",
+                "tops":"//a[normalize-space()='Tops']",
+                "saree":"//a[normalize-space()='Saree']"
+            },
+            "menSubCategory":{
+                "tShirts":"//a[normalize-space()='Tshirts']",
+                "jeans":"//a[normalize-space()='Jeans']"
+            },
+            "kidsSubCategory":{
+                "dress":"//div[@id='Kids']//a[contains(text(),'Dress')]",
+                "tops&Shirts":"//a[normalize-space()='Tops & Shirts']"
+            }
+            
+        }
+    }
+
+
+
+
+
+}
